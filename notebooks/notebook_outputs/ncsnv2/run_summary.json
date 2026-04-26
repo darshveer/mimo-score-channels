@@ -1,0 +1,5 @@
+{
+  "score_result_file": "results\\score\\train-CDL-C_test-CDL-C\\results.pt",
+  "baseline_result_file": "notebook_outputs\\ncsnv2\\comparisons\\baseline_results.pt",
+  "plot_dir": "notebook_outputs\\ncsnv2\\plots"
+}
