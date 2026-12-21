@@ -1,0 +1,40 @@
+{
+  "PROJECT_ROOT": "C:\\Users\\Darsh Veer Singh\\OneDrive - iiit-b\\Sem 7\\COM801 - Reading Elective\\mimo-score-channels",
+  "RIS_MAT_PATH": "C:\\Users\\Darsh Veer Singh\\OneDrive - iiit-b\\Sem 7\\COM801 - Reading Elective\\mimo-score-channels\\RIS_Channels.mat",
+  "CHANNEL_MODE": "total",
+  "TRAIN_CHANNEL": "RIS-Total",
+  "TEST_CHANNEL": "RIS-Total",
+  "TRAIN_RATIO": 0.9,
+  "SPACING_LIST": [
+    0.5
+  ],
+  "PILOT_ALPHA_LIST": [
+    0.6
+  ],
+  "RUN_TRAINING": true,
+  "RUN_SCORE_INFERENCE": true,
+  "RUN_COMPARISONS": true,
+  "RUN_WGAN_BASELINE": false,
+  "SNR_RANGE": [
+    -10.0,
+    -7.5,
+    -5.0,
+    -2.5,
+    0.0,
+    2.5,
+    5.0,
+    7.5,
+    10.0,
+    12.5,
+    15.0,
+    17.5,
+    20.0,
+    22.5,
+    25.0,
+    27.5,
+    30.0
+  ],
+  "WGAN_STEPS": 400,
+  "WGAN_LR": 0.01,
+  "WGAN_L2": 0.1
+}

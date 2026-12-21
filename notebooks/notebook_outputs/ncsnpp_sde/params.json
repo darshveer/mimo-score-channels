@@ -11,7 +11,7 @@
   "RUN_TRAINING": true,
   "RUN_SCORE_INFERENCE": true,
   "RUN_COMPARISONS": true,
-  "RUN_WGAN_BASELINE": true,
+  "RUN_WGAN_BASELINE": false,
   "SNR_RANGE": [
     -10.0,
     -7.5,

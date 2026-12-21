@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "Clean",
+    "snr": 10.0,
+    "sbl_known": -4.675602882524273,
+    "sbl_unknown": -3.428555491111394,
+    "beamspace": -5.581653118133545,
+    "dual_fused": -5.701661109924316
+  },
+  {
+    "scenario": "Clean",
+    "snr": 20.0,
+    "sbl_known": -10.462597156532706,
+    "sbl_unknown": -10.312090064482362,
+    "beamspace": -13.206225395202637,
+    "dual_fused": -12.792654991149902
+  },
+  {
+    "scenario": "Diffuse_5pct",
+    "snr": 10.0,
+    "sbl_known": -4.126636134515754,
+    "sbl_unknown": -2.9945269082560926,
+    "beamspace": -3.6482491493225098,
+    "dual_fused": -4.765830993652344
+  },
+  {
+    "scenario": "Diffuse_5pct",
+    "snr": 20.0,
+    "sbl_known": -8.735133787471977,
+    "sbl_unknown": -8.67551613351796,
+    "beamspace": -10.466618537902832,
+    "dual_fused": -10.283271789550781
+  },
+  {
+    "scenario": "Phase_8deg",
+    "snr": 10.0,
+    "sbl_known": -4.509669983559997,
+    "sbl_unknown": -3.3657333265117884,
+    "beamspace": -3.008716106414795,
+    "dual_fused": -5.11660099029541
+  },
+  {
+    "scenario": "Phase_8deg",
+    "snr": 20.0,
+    "sbl_known": -10.02670719186308,
+    "sbl_unknown": -9.847527335647607,
+    "beamspace": -11.724806785583496,
+    "dual_fused": -11.698885917663574
+  }
+]
