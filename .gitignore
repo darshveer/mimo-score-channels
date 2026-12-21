@@ -11,6 +11,7 @@ __pycache__/
 *.egg-info/
 .installed.cfg
 *.egg
+.agents/
 
 # Environments
 .env
@@ -30,3 +31,39 @@ venv.bak/
 
 # Data Files
 *.mat
+
+# Graphify local cache and scratch files (keep graph.json, GRAPH_REPORT.md, graph.html)
+graphify-out/cache/
+graphify-out/.graphify_*
+graphify-out/.needs_update
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local logs and temporary artifacts
+*.log
+*.tmp
+
+# Presentations and paper manuscripts (keep only code, docs, and results tracked)
+*.pptx
+*.ppt
+*.pdf
+*.docx
+*.tex
+*.bib
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+build_helpers.py
+generate_mainframe_pptx.py
+presentation_mainframe_30min.html
+presenter_notes_window.html
